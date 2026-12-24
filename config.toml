@@ -1,0 +1,46 @@
+# Default settings for youtube_downloader.py
+# Any CLI flag passed on the command line overrides the values below.
+
+output = "./downloads"
+quality = "best"          # best, 2160, 1440, 1080, 720, 480, 360
+audio = false             # true to extract audio only
+audio_format = "mp3"      # mp3, m4a, opus, flac, wav
+
+# Subtitles & embedding
+subs = false
+sub_langs = "en.*"
+embed_metadata = false
+embed_thumbnail = false
+
+# Optional automation paths / throttling (uncomment to enable)
+# auto_resume saves a per-playlist archive.txt automatically so interrupted playlists
+# skip already-downloaded videos and resume where they left off.
+auto_resume = true
+# archive = "archive.txt"   # set to use one shared archive file instead
+# rate_limit = "5M"
+
+# Cookies for YouTube Premium, members-only, or age-restricted videos
+# Use ONLY one of the two lines below (run --list-browsers to see detected browsers):
+cookies_file = "cookies.txt"
+# cookies_from_browser = "auto"      # auto (prefers firefox), firefox, edge, chrome, brave, chrome:Profile 1
+
+# Optional YouTube extractor client override if you hit stubborn HTTP 403 errors
+# (leave commented to use yt-dlp defaults with auto-detected Node/Deno JS runtime)
+# player_client = "tv,mweb"
+
+# Optional bgutil-ytdlp-pot-provider server folder (auto-detected if located next to script or in ~/)
+# pot_server_home = "./bgutil-ytdlp-pot-provider/server"
+
+# Polite pacing to avoid YouTube "Sign in to confirm you're not a bot" rate limits
+sleep_interval = 3          # minimum seconds to wait between videos (0 to disable)
+max_sleep_interval = 8      # randomized max seconds between videos
+sleep_interval_requests = 1 # seconds to wait between HTTP metadata requests
+
+# Terminal UI & rocket animation
+animation = true
+paper = false             # true for light terminal backgrounds
+sync_rocket = true        # true to sync launch/climb/landing to real download progress
+
+# Completion notifications
+notify = true             # desktop toast notification when finished
+sound = true              # subtle audio chime when finished
